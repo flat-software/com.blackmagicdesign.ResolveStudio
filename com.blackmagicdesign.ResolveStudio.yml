@@ -87,8 +87,8 @@ modules:
     sources:
       - type: archive
         dest-filename: resolve.zip
-        url: http://localhost:5173/download/19d7b1f6daf94f7f8203c68f17237b30
-        sha256: 5fbd904996158b907bc755511580aca59f6374977fac956f2eccd86c0dbe3bf8
+        url: http://localhost:5173/download/d1c3ff4332d14ffc904fbd7d1a80d6b9
+        sha256: 8cb1aea1c3d564f004a006c44c8f3fdc4f21b0cb14e8a598900a3f20e17db3cf
         x-checker-data:
           type: json
           url: http://localhost:5173/version/stable
